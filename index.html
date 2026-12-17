@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KINETIX MOBILE — Zamonaviy smartfonlar va flagman telefonlar onlayn do'koni. Rasmiy kafolat va tezkor yetkazib berish.">
+    <meta name="keywords" content="telefonlar, smartfonlar, flagman telefon, telefon dokon, Kinetix Mobile">
+    <meta name="author" content="KINETIX MOBILE">
+    <title>KINETIX MOBILE | Premium Smartfonlar Do'koni</title>
+
+    <!-- Google Fonts: Space Grotesk (Texnologik sarlavhalar) va Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Ikonkalar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Asosiy CSS fayl -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sahifa yuklanish ekrani (Preloader) -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="phone-loader-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-pulse"></div>
+            </div>
+            <span class="preloader-brand">KINETIX MOBILE</span>
+            <p class="preloader-sub">NEXT-GEN SMARTPHONES • TASHKENT</p>
+        </div>
+    </div>
+
+    <!-- Yuqori e'lonlar paneli -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <p><i class="fa-solid fa-mobile-screen-button"></i> Barcha smartfonlarga 1 yillik rasmiy kafolat va IMEI ro'yxatdan o'tkazilgan</p>
+            <div class="top-bar-right">
+                <a href="tel:+998905554433"><i class="fa-solid fa-phone"></i> +998 (90) 555-44-33</a>
+                <span>•</span>
+                <a href="#store-info">Showroom manzili</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Asosiy Navigatsiya (Header) -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menyu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <a href="#" class="brand-logo">
+                <span class="logo-main">KINETIX MOBILE</span>
+                <span class="logo-sub">HARDWARE & PRECISION</span>
+            </a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#catalog" class="nav-link">Smartfonlar</a></li>
+                    <li><a href="#flagship" class="nav-link">Flagman</a></li>
+                    <li><a href="#tech-specs" class="nav-link">Texnologiya</a></li>
+                    <li><a href="#reviews" class="nav-link">Fikrlar</a></li>
+                    <li><a href="#store-info" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="searchToggleBtn" class="icon-btn" aria-label="Qidirish" title="Model yoki xotira qidirish">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button id="wishlistToggleBtn" class="icon-btn" aria-label="Sevimlilar" title="Sevimlilar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="wishlistCount" class="badge">0</span>
+                </button>
+                <button id="cartToggleBtn" class="icon-btn" aria-label="Savatcha" title="Savatcha">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount" class="badge">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Qidiruv Paneli -->
+        <div id="searchBarOverlay" class="search-overlay">
+            <div class="container search-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="globalSearchInput" placeholder="Model nomi, kamera yoki protsessor bo'yicha qidiring (masalan: Pro, Ultra, Fold, OLED)...">
+                <button id="closeSearchBtn" class="close-search-btn" aria-label="Yopish">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobil Navigatsiya Menyusi -->
+    <div id="mobileNavDrawer" class="mobile-nav-drawer">
+        <div class="mobile-nav-header">
+            <span class="logo-main">KINETIX MOBILE</span>
+            <button id="closeMobileMenuBtn" class="close-drawer-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Bosh sahifa</a></li>
+            <li><a href="#catalog" class="mobile-nav-link">Barcha Smartfonlar</a></li>
+            <li><a href="#flagship" class="mobile-nav-link">Yangi Flagman</a></li>
+            <li><a href="#tech-specs" class="mobile-nav-link">Texnik Standart</a></li>
+            <li><a href="#reviews" class="mobile-nav-link">Xaridorlar Fikri</a></li>
+            <li><a href="#store-info" class="mobile-nav-link">Manzil va Aloqa</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+            <p>Ish vaqti: Har kuni 10:00 – 21:00</p>
+            <p>Toshkent sh., Shayxontohur tumani, Navoiy ko'chasi, 18</p>
+        </div>
+    </div>
+
+    <!-- Asosiy Kontent -->
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">2026 FLAGMAN SERIYASI • TITAN & LTPO OLED</span>
+                    <h1 class="hero-title">Tezlik va Aniqlik — <span class="outline-text">Oq va Qora</span> Minimalizmda</h1>
+                    <p class="hero-desc">
+                        Yuqori unumdorlikdagi protsessorlar, professional optik kameralar va mustahkam korpusga ega eng so'nggi smartfonlar. Har bir qurilma rasmiy kafolat bilan taqdim etiladi.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn btn-primary">Smartfon tanlash</a>
+                        <a href="#flagship" class="btn btn-outline">Flagman model</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong>120 Hz</strong>
+                            <span>ProMotion LTPO ekran</span>
+                        </div>
+                        <div class="metric-sep"></div>
+                        <div class="metric-item">
+                            <strong>IMEI+</strong>
+                            <span>To'liq ro'yxatdan o'tgan</span>
+                        </div>
+                        <div class="metric-sep"></div>
+                        <div class="metric-item">
+                            <strong>1 YIL</strong>
+                            <span>Rasmiy servis kafolati</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-frame">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=85" alt="Kinetix Mobile Flagman Smartfon" class="hero-img">
+                        <div class="hero-glass-badge">
+                            <span class="tag-pill">TOP MODEL</span>
+                            <h4>Kinetix X1 Pro Titanium</h4>
+                            <p>256 GB • 120Hz OLED • 200MP Kamera</p>
+                            <span class="hero-card-price">11 400 000 so'm dan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. AFZALLIKLAR PANELI -->
+        <section class="guarantees-strip">
+            <div class="container guarantees-grid">
+                <div class="guarantee-item">
+                    <i class="fa-solid fa-check-double"></i>
+                    <div>
+                        <h3>IMEI Ro'yxatdan O'tgan</h3>
+                        <p>Barcha smartfonlar O'zbekiston tarmog'ida ishlashga 100% tayyor.</p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <h3>1 Yillik Rasmiy Kafolat</h3>
+                        <p>Zavod nuqsonlariga qarshi kafolatli servis xizmati.</p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <h3>Tezkor Yetkazib Berish</h3>
+                        <p>Toshkent bo'ylab 2–4 soatda, viloyatlarga ishonchli kuryer orqali.</p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    <div>
+                        <h3>7 Kunlik Tekshiruv</h3>
+                        <p>Qurilmani olib, barcha funksiyalarini xotirjam sinab ko'ring.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SMARTFONLAR KATALOGI -->
+        <section id="catalog" class="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">SMARTFONLAR KATALOGI</span>
+                    <h2 class="section-title">Saralangan Modellar</h2>
+                    <p class="section-sub">Har bir telefon kartochkasida ichki xotira hajmini (256 GB yoki 512 GB) tanlang va narxini ko'ring.</p>
+                </div>
+
+                <!-- Filtr va Saralash -->
+                <div class="catalog-toolbar">
+                    <div class="filter-group" id="categoryFilters">
+                        <button class="filter-btn active" data-category="all">Barchasi</button>
+                        <button class="filter-btn" data-category="flagship">Flagman</button>
+                        <button class="filter-btn" data-category="pro-ultra">Pro & Ultra</button>
+                        <button class="filter-btn" data-category="foldable">Foldable</button>
+                        <button class="filter-btn" data-category="compact">Compact</button>
+                    </div>
+
+                    <div class="sort-wrapper">
+                        <label for="sortSelect">Saralash:</label>
+                        <select id="sortSelect" class="sort-select">
+                            <option value="featured">Tavsiya etilgan</option>
+                            <option value="price-asc">Narx: Arzondan qimmatga</option>
+                            <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                            <option value="name-asc">Nomi: A – Z</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="results-info">
+                    Ko'rsatilmoqda: <strong id="showingCount">0</strong> ta smartfon modeli
+                </div>
+
+                <!-- Mahsulotlar Gridi (JS orqali yuklanadi) -->
+                <div id="productsGrid" class="products-grid"></div>
+            </div>
+        </section>
+
+        <!-- 4. FLAGMAN SHOWCASE (Qora Kontrast Bo'lim) -->
+        <section id="flagship" class="flagship-section">
+            <div class="container flagship-grid">
+                <div class="flagship-visuals">
+                    <div class="flag-main-img">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=85" alt="Kinetix Ultra Studio Edition">
+                    </div>
+                    <div class="flag-floating-img">
+                        <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&w=600&q=85" alt="Smartfon kamera moduli">
+                    </div>
+                </div>
+
+                <div class="flagship-content">
+                    <span class="flag-label">LIMITED EDITION • TITANIUM CHASSIS</span>
+                    <h2 class="flag-title">"KINETIX ULTRA STUDIO"</h2>
+                    <p class="flag-desc">
+                        Professional mobil suratga olish, og'ir o'yinlar va kundalik ko'p vazifali ishlar uchun yaratilgan eng kuchli smartfon. Mat qora titan ramka va yorqin 6.8 dyuymli LTPO OLED displey.
+                    </p>
+
+                    <div class="specs-mini">
+                        <div class="spec-row">
+                            <span class="spec-key">Protsessor:</span>
+                            <span class="spec-val">3nm Octa-Core Flagman Chip • 16 GB RAM</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">Kamera tizimi:</span>
+                            <span class="spec-val">200 MP asosiy + 50 MP periskop zoom + 50 MP ultra-keng</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">Batareya va quvvatlash:</span>
+                            <span class="spec-val">5500 mAh • 80W tezkor va simsiz quvvatlash</span>
+                        </div>
+                    </div>
+
+                    <div class="flag-action-bar">
+                        <div>
+                            <span class="flag-old-price">16 200 000 so'm</span>
+                            <span class="flag-price">14 800 000 so'm <small>(512 GB)</small></span>
+                        </div>
+                        <button id="addFlagshipBtn" class="btn btn-white">
+                            <i class="fa-solid fa-bag-shopping"></i> Savatchaga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TEXNIK STANDARTLAR -->
+        <section id="tech-specs" class="tech-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">MUHANDISLIK DARAJASI</span>
+                    <h2 class="section-title">Nima Uchun Kinetix Mobile?</h2>
+                    <p class="section-sub">Har bir smartfon qattiq sifat nazorati, displey aniqligi va batareya chidamliligi tekshiruvidan o'tadi.</p>
+                </div>
+
+                <div class="tech-cards">
+                    <div class="tech-card">
+                        <span class="step-num">01</span>
+                        <h3>120Hz LTPO OLED Displey</h3>
+                        <span class="spec-pill">HDR10+ • 2600 nits</span>
+                        <p>Quyosh nurida ham tiniq ko'rinadigan yuqori yorqinlik va kontentga moslashuvchi 1–120 Hz yangilanish chastotasi.</p>
+                    </div>
+
+                    <div class="tech-card">
+                        <span class="step-num">02</span>
+                        <h3>Optik Barqarorlashtirilgan Kamera</h3>
+                        <span class="spec-pill">4K 60fps Video • Tungi rejim</span>
+                        <p>Kam yorug'likda ham shovqinsiz kadrlar, tabiiy rang uzatish va uzoq masofadagi obyektlarni tiniq yaqinlashtirish.</p>
+                    </div>
+
+                    <div class="tech-card">
+                        <span class="step-num">03</span>
+                        <h3>IP68 Himoya va Tezkor Batareya</h3>
+                        <span class="spec-pill">Chang va suvdan himoya</span>
+                        <p>Kundalik faoliyatga chidamli korpus, uzoq ishlaydigan akkumulyator va qisqa vaqtda to'ladigan quvvat tizimi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MIJOZLAR FIKRI -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">XARIDORLAR TAASSUROTI</span>
+                    <h2 class="section-title">Mijozlarimiz Fikrlari</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "Kinetix X1 Pro modelini 512 GB hajmda oldim. Kamerasi va ekranining ravshanligi juda a'lo darajada. IMEI darhol tekshirildi, hammasidan mamnunman."
+                        </p>
+                        <div class="reviewer">
+                            <div class="avatar">SA</div>
+                            <div>
+                                <h4>Sanjar Abdullayev</h4>
+                                <span>Toshkent • Tasdiqlangan xaridor</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "Katta ekranli telefonlar ko'p edi, lekin Kinetix Air Compact modelini topib juda xursand bo'ldim. Qo'lda juda qulay turadi, tez ishlaydi va kuryer 3 soatda olib keldi."
+                        </p>
+                        <div class="reviewer">
+                            <div class="avatar">ZR</div>
+                            <div>
+                                <h4>Zarina Rasulova</h4>
+                                <span>Buxoro • Tasdiqlangan xaridor</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "Saytda 256 GB va 512 GB narxlarini darhol solishtirib tanlash juda qulay ekan. Qadoqlanishi ham toza va ishonchli. Keyingi smartfonni ham shu yerdan olaman."
+                        </p>
+                        <div class="reviewer">
+                            <div class="avatar">DK</div>
+                            <div>
+                                <h4>Davron Karimov</h4>
+                                <span>Samarqand • Tasdiqlangan xaridor</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. YANGILIKLAR VA PROMOKOD (Newsletter) -->
+        <section class="newsletter-section">
+            <div class="container newsletter-box">
+                <div class="newsletter-info">
+                    <h2>Yangi Relizlar va 5% Chegirma</h2>
+                    <p>Yangi smartfon modellari sotuvga chiqishi haqida birinchi bo'lib biling va <strong>MOBILE5</strong> promokodi orqali aksessuarlarga chegirma oling.</p>
+                </div>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Email manzilingizni kiriting..." required>
+                    <button type="submit" class="btn btn-primary">Obuna bo'lish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="store-info" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="footer-logo">KINETIX MOBILE</a>
+                <p class="footer-text">
+                    Zamonaviy mobil qurilmalar, ishonchli servis va shaffof xarid tajribasini taklif etuvchi onlayn do'kon.
+                </p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#catalog" data-filter-link="flagship">Flagman smartfonlar</a></li>
+                    <li><a href="#catalog" data-filter-link="pro-ultra">Pro & Ultra seriya</a></li>
+                    <li><a href="#catalog" data-filter-link="foldable">Buklama (Foldable)</a></li>
+                    <li><a href="#catalog" data-filter-link="compact">Compact modellar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Xaridorlar Uchun</h4>
+                <ul>
+                    <li><a href="#tech-specs">Kafolat va servis</a></li>
+                    <li><a href="#flagship">IMEI tekshirish</a></li>
+                    <li><a href="#store-info">Yetkazib berish</a></li>
+                    <li><a href="#reviews">Mijozlar fikri</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Do'kon Manzili</h4>
+                <ul class="contact-items">
+                    <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., Navoiy ko'chasi, 18-uy</li>
+                    <li><i class="fa-solid fa-phone"></i> +998 (90) 555-44-33</li>
+                    <li><i class="fa-solid fa-envelope"></i> sales@kinetixmobile.uz</li>
+                    <li><i class="fa-regular fa-clock"></i> Har kuni: 10:00 – 21:00</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 KINETIX MOBILE. Barcha huquqlar himoyalangan.</p>
+                <div class="pay-badges">
+                    <span>UZCARD</span>
+                    <span>HUMO</span>
+                    <span>VISA</span>
+                    <span>CLICK / PAYME</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODALLAR VA YON PANELLAR                                              -->
+    <!-- ===================================================================== -->
+
+    <div id="globalBackdrop" class="backdrop"></div>
+
+    <!-- 1. SAVATCHA (Cart Drawer) -->
+    <aside id="cartDrawer" class="drawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3>Savatcha (<span id="drawerCartCount">0</span>)</h3>
+            <button id="closeCartBtn" class="close-drawer-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div id="cartItemsContainer" class="drawer-body"></div>
+
+        <div id="cartFooter" class="drawer-footer">
+            <div class="promo-row">
+                <input type="text" id="promoInput" placeholder="Promokod: MOBILE5">
+                <button id="applyPromoBtn" type="button">Qo'llash</button>
+            </div>
+            <div id="promoMessage" class="promo-msg"></div>
+
+            <div class="totals-list">
+                <div class="total-line">
+                    <span>Mahsulotlar narxi:</span>
+                    <span id="cartSubtotal">0 so'm</span>
+                </div>
+                <div class="total-line" id="discountRow" style="display: none;">
+                    <span>Chegirma (5%):</span>
+                    <span id="cartDiscount">-0 so'm</span>
+                </div>
+                <div class="total-line">
+                    <span>Yetkazib berish:</span>
+                    <span>Bepul</span>
+                </div>
+                <div class="total-line grand-total">
+                    <span>Jami to'lov:</span>
+                    <span id="cartTotal">0 so'm</span>
+                </div>
+            </div>
+
+            <button id="proceedCheckoutBtn" class="btn btn-primary btn-block">Buyurtmani rasmiylashtirish</button>
+        </div>
+    </aside>
+
+    <!-- 2. SEVIMLILAR (Wishlist Drawer) -->
+    <aside id="wishlistDrawer" class="drawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3>Sevimli Modellar (<span id="drawerWishlistCount">0</span>)</h3>
+            <button id="closeWishlistBtn" class="close-drawer-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="wishlistItemsContainer" class="drawer-body"></div>
+    </aside>
+
+    <!-- 3. BATAFSIL TEXNIK KO'RISH MODALI (Quick View) -->
+    <div id="quickViewModal" class="modal" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <button id="closeQuickViewBtn" class="modal-close-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- 4. BUYURTMA RASMIYLASHTIRISH MODALI -->
+    <div id="checkoutModal" class="modal" aria-hidden="true">
+        <div class="modal-dialog">
+            <button id="closeCheckoutBtn" class="modal-close-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="modal-title">Buyurtmani Rasmiylashtirish</h3>
+            <p class="modal-sub">Ma'lumotlaringizni kiriting, menejerimiz tez orada bog'lanadi.</p>
+
+            <form id="checkoutForm" class="checkout-form">
+                <div class="form-group">
+                    <label for="customerName">Ism va familiyangiz *</label>
+                    <input type="text" id="customerName" required placeholder="Masalan: Jasurbek Olimov">
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Telefon raqamingiz *</label>
+                    <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67">
+                </div>
+                <div class="form-group">
+                    <label for="customerCity">Shahar / Viloyat *</label>
+                    <select id="customerCity" required>
+                        <option value="Toshkent shahri">Toshkent shahri</option>
+                        <option value="Samarqand">Samarqand</option>
+                        <option value="Buxoro">Buxoro</option>
+                        <option value="Farg'ona">Farg'ona</option>
+                        <option value="Andijon">Andijon</option>
+                        <option value="Namangan">Namangan</option>
+                        <option value="Boshqa hudud">Boshqa hudud</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="customerAddress">Yetkazib berish manzili *</label>
+                    <textarea id="customerAddress" rows="2" required placeholder="Tuman, ko'cha, uy raqami..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>To'lov usuli</label>
+                    <div class="radio-grid">
+                        <label class="radio-box">
+                            <input type="radio" name="paymentMethod" value="Kuryerga naqd/karta" checked>
+                            <span>Kuryerga naqd yoki karta</span>
+                        </label>
+                        <label class="radio-box">
+                            <input type="radio" name="paymentMethod" value="Click / Payme">
+                            <span>Click / Payme</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checkout-total">
+                    <span>Jami to'lov:</span>
+                    <strong id="checkoutFinalTotal">0 so'm</strong>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Buyurtmani tasdiqlash</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Xabarnoma (Toast) -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- JavaScript fayl -->
+    <script src="app.js"></script>
+</body>
+</html>
